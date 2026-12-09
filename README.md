@@ -10,7 +10,7 @@
 [![Val AUC](https://img.shields.io/badge/Validation%20AUC-0.7764-2E7D32)](#-results)
 [![Notebooks](https://img.shields.io/badge/Notebooks-4-F37626?logo=jupyter&logoColor=white)](#-notebooks)
 
-🎥 [**Watch the 1-minute architecture walkthrough**](https://drive.google.com/file/d/XXXXXXXX/view?usp=sharing)
+🎥 [**Watch the 1-minute architecture walkthrough**](https://drive.google.com/file/d/1vdVtdTPMM3Z21YRkVKSRzGjtSvt_W6pG/view?usp=sharing)
 
 </div>
 
