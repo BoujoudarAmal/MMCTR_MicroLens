@@ -10,7 +10,7 @@
 [![Val AUC](https://img.shields.io/badge/Validation%20AUC-0.7764-2E7D32)](#-results)
 [![Notebooks](https://img.shields.io/badge/Notebooks-4-F37626?logo=jupyter&logoColor=white)](#-notebooks)
 
-### 🎥 [**Watch the 1-minute architecture walkthrough**](PUT_YOUR_VIDEO_LINK_HERE)
+🎥 [**Watch the 1-minute architecture walkthrough**](https://drive.google.com/file/d/XXXXXXXX/view?usp=sharing)
 
 </div>
 
@@ -252,13 +252,6 @@ Designed for **Kaggle (GPU)**.
 ├── 02_Task1_Multimodal_Embedding.ipynb
 ├── 03_Task2_CTR_Prediction.ipynb
 ├── 04_Cascade_Soumission.ipynb
-├── docs/
-│   ├── PLAN_EXPERIMENTAL.md
-│   ├── ETAT_DE_L_ART.md
-│   └── KAGGLE_SETUP.md
-├── tests/
-│   ├── test_synthetique.py
-│   └── QA_synthetique.log
 └── README.md
 ```
 
@@ -268,6 +261,6 @@ Built on the official [WWW 2025 MMCTR challenge repository](https://github.com/r
 
 ## 👩‍💻 Author
 
-**Amal Boujoudar (Melo)** — Master WISD, Faculté des Sciences Dhar El Mahraz, Fès
+**Amal Boujoudar** — Master WISD, Faculté des Sciences Dhar El Mahraz, Fès
 
 ⭐ If this helped you, consider starring the repo!
